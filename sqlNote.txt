@@ -1,0 +1,110 @@
+//Database....
+//A database is a structured collection of data that is organized so that it can be easily accessed , managed, and updated. it is typically stored and manage using specialized software called a database management system (dmms)
+
+
+//what is dbms ..
+
+//itts a software .
+// dbms stands for datbase management system, it is software that allows users to interact woith databaase . Dbms, Dbms are designed to manage large volumes of data efficiently and provide mechanisms for storing retrieving , updatting and managing that data ..
+//oracle
+
+
+
+//SQL
+sql (structured query language) its a standardized language for managing relational database, you can use it to interact with various database system to insert, update, delete, and retrieve data ..
+
+//Mysql .
+Mysql : An open-source rdbms thst uses Sql . think of is as a database with sql as its access language, other examples include microsoft sql server and other databasse ..
+
+
+Anology ...
+
+//Imagine Sql ass a common laguage you can use to communicate with different librarians (relational database management systems).my sql would be a specific library with its own collection(datbase) that you can access and manage using sql commands ..
+
+
+************************************
+///1. Type of Database
+
+MongoDB is a NoSQL (non-relational) database that stores data in the form of documents using a flexible, JSON-like format called BSON.
+
+MySQL is a relational database that stores data in tables with fixed rows and columns.
+
+
+
+2. Data Structure
+
+In MongoDB, data is organized in collections of documents. Each document can have a different structure, allowing flexibility.
+
+In MySQL, data is organized in tables, and each row follows a strict structure defined by a schema.
+
+
+
+3. Schema Design
+
+MongoDB is schema-less, meaning new fields can be added to documents without affecting other documents in the same collection.
+
+MySQL has a fixed schema, so any structural change (like adding a new column) requires altering the table design.
+
+
+
+4. Query Language
+
+MongoDB uses MQL (MongoDB Query Language), which is based on JavaScript-like syntax for data manipulation.
+
+MySQL uses SQL (Structured Query Language) to perform operations such as SELECT, INSERT, UPDATE, and DELETE.
+
+
+5. Relationships
+
+MongoDB handles relationships through embedded documents or manual references between collections.
+
+MySQL uses foreign keys and joins to maintain relationships between multiple tables.
+
+
+6. Scalability
+
+MongoDB supports horizontal scaling, meaning data can be distributed across multiple servers easily.
+
+MySQL typically supports vertical scaling, meaning you increase the power (CPU, RAM) of a single server.
+
+
+7. Performance
+
+MongoDB is faster for unstructured or semi-structured data because it does not require joins and uses flexible storage.
+
+MySQL performs better for structured and transactional data, especially when relationships between data are complex.
+
+8. Transactions
+
+MongoDB supports ACID transactions (since version 4.0) but is mainly optimized for high performance and flexibility.
+
+MySQL fully supports ACID properties, making it ideal for applications where data integrity is crucial (like banking systems).
+
+9. Use Cases
+
+MongoDB is best suited for applications like real-time analytics, content management, IoT, and big data.
+
+MySQL is commonly used in financial systems, ERP, and other structured business applications.
+
+10. Example
+
+MongoDB stores data like:
+
+{ "name": "Debanjan", "age": 21, "city": "Kolkata" }
+
+
+MySQL stores data in a table like:
+
+name	age	city
+Debanjan	21	Kolkata
+Conclusion
+
+In simple terms, MongoDB offers flexibility and scalability for modern, data-heavy applications, while MySQL ensures stability and consistency for structured, transactional systems.
+
+
+
+******************************
+
+
+
+
